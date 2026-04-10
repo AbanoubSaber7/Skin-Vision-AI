@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928838830304",
+    "project_id": "skin-vision-ai-1210f",
+    "storage_bucket": "skin-vision-ai-1210f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928838830304:android:b81329d0035d82c51ba885",
+        "android_client_info": {
+          "package_name": "com.example.skin_cancer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA73bGgCBZ34Aw7gxEJXy5FYnl0Vj4DPFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

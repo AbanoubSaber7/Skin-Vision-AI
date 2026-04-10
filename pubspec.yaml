@@ -1,0 +1,24 @@
+name: skin_cancer_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.11.0 <4.0.0' # هذا هو السطر الذي حل المشكلة
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.0.7
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0 # تأكد من أن الإصدار هنا 3.0.0 أو متوافق مع الـ SDK
+
+flutter:
+  uses-material-design: true
